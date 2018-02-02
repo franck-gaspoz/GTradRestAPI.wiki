@@ -9,6 +9,7 @@ This program is Free and Open Source. Developed with .NET Framework 4.6.2, C# an
 ### command line usage: 
 type GTradRestAPI.exe to get help:
 
+<code>
 Goggle Trad Rest API 1.0.0.0
 (c) 2018 Franck Gaspoz http://franckgaspoz.fr
 
@@ -21,6 +22,7 @@ source_langid target_langid text [-q]
     -q : turn off all outputs excepting errors
 or
     -list : dump list of langugaes ids & names
+</code>
 
 ### examples:
 
