@@ -21,7 +21,7 @@ GTradRestAPI.exe
 
 command line syntax:
 
-source_langid target_langid text [-q]
+ source_langid target_langid text [-q]
 
     source_langid : original text lang id
 
