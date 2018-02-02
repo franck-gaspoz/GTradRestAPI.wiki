@@ -7,22 +7,32 @@ The official Google Translate API is available for companies by paying a license
 This program is Free and Open Source. Developed with .NET Framework 4.6.2, C# and VS 2015. First release Feb 2018
 
 ### command line usage: 
+
 type GTradRestAPI.exe to get help:
 
-<code>
+
 Goggle Trad Rest API 1.0.0.0
+
 (c) 2018 Franck Gaspoz http://franckgaspoz.fr
+
 
 GTradRestAPI.exe
 
+
 command line syntax:
+
 source_langid target_langid text [-q]
+
     source_langid : original text lang id
+
     target_langid : translated text lang id
+
     -q : turn off all outputs excepting errors
+
 or
+
     -list : dump list of langugaes ids & names
-</code>
+
 
 ### examples:
 
