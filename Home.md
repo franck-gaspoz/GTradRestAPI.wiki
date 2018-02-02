@@ -20,7 +20,7 @@ command line syntax:
     target_langid : translated text lang id
     -q : turn off all outputs excepting errors
 or
-    -list : dump list of langugaes ids & names
+    -list : dump list of languagaes ids & names
 ~~~~
 
 ### examples:
